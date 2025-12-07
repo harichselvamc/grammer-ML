@@ -1,0 +1,21 @@
+incorrect,expected,pred_fp32,pred_int8,exact_fp32,exact_int8,same_pred,latency_int8_ms
+She go to school yesterday.,She went to school yesterday.,She went to school yesterday.,She went to school yesterday.,True,True,True,191.50499999523163
+He don’t like play football.,He doesn’t like playing football.,He doesn’t like playing football.,He doesn’t like to play football.,True,False,False,137.99960003234446
+I has a apple in my bag.,I have an apple in my bag.,I have an apple in my bag.,I have an apple in my bag.,True,True,True,118.04750002920628
+This sentence are very bad writed.,This sentence is very badly written.,This sentence is very bad written.,This sentence is very bad written.,False,False,True,98.27590000350028
+I am looking forward to meet you yesterday.,I was looking forward to meeting you yesterday.,I am looking forward to meeting you yesterday.,I am looking forward to meeting you yesterday.,False,False,True,129.14239999372512
+She no like the movie.,She does not like the movie.,She doesn't like the movie.,She doesn't like the movie.,False,False,True,105.86039995541796
+He is engineer in a big company.,He is an engineer in a big company.,He is an engineer in a big company.,He is an engineer in a big company.,True,True,True,146.34999999543652
+We was late because the traffic.,We were late because of the traffic.,We were late because of the traffic.,We were late because of the traffic.,True,True,True,107.70970000885427
+I am agree with you.,I agree with you.,I agree with you.,I agree with you.,True,True,True,69.69530001515523
+They didn’t went to the party.,They didn’t go to the party.,They didn’t go to the party.,They didn’t go to the party.,True,True,True,128.38399998145178
+This information are very important.,This information is very important.,This information is very important.,This information is very important.,True,True,True,77.25289999507368
+He speak English very good.,He speaks English very well.,He speaks English very well.,He speaks English very well.,True,True,True,79.36909998534247
+There is many reasons to do this.,There are many reasons to do this.,There are many reasons to do this.,There are many reasons to do this.,True,True,True,120.23080000653863
+I am since two years in this company.,I have been in this company for two years.,I am since two years in this company.,I have been for two years in this company.,False,False,False,145.3963000094518
+She didn’t told me about it.,She didn’t tell me about it.,She didn’t tell me about it.,She didn’t tell me about it.,True,True,True,133.96420003846288
+The life is hard sometimes.,Life is hard sometimes.,The life is hard sometimes.,The life is hard sometimes.,False,False,True,80.489200016018
+I have visited last year Paris.,I visited Paris last year.,I have visited last year Paris.,I have visited last year Paris.,False,False,True,99.06460001366213
+He is married with a doctor.,He is married to a doctor.,He is married with a doctor.,He is married with a doctor.,False,False,True,115.08469999535009
+We discussed about the problem.,We discussed the problem.,We discussed the problem.,We discussed the problem.,True,True,True,78.13689997419715
+I didn’t understood what you said.,I didn’t understand what you said.,I didn’t understand what you said.,I didn’t understand what you said.,True,True,True,142.48330000555143

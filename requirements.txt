@@ -1,0 +1,6 @@
+torch
+transformers
+sentencepiece
+onnx
+onnxruntime
+onnxruntime-tools

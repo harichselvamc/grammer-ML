@@ -1,0 +1,21 @@
+incorrect,expected,predicted,exact_match
+She go to school yesterday.,She went to school yesterday.,She went to school yesterday.,True
+He don’t like play football.,He doesn’t like playing football.,He doesn’t like playing football.,True
+I has a apple in my bag.,I have an apple in my bag.,I have an apple in my bag.,True
+This sentence are very bad writed.,This sentence is very badly written.,This sentence is very bad written.,False
+I am looking forward to meet you yesterday.,I was looking forward to meeting you yesterday.,I am looking forward to meeting you yesterday.,False
+She no like the movie.,She does not like the movie.,She doesn't like the movie.,False
+He is engineer in a big company.,He is an engineer in a big company.,He is an engineer in a big company.,True
+We was late because the traffic.,We were late because of the traffic.,We were late because of the traffic.,True
+I am agree with you.,I agree with you.,I agree with you.,True
+They didn’t went to the party.,They didn’t go to the party.,They didn’t go to the party.,True
+This information are very important.,This information is very important.,This information is very important.,True
+He speak English very good.,He speaks English very well.,He speaks English very well.,True
+There is many reasons to do this.,There are many reasons to do this.,There are many reasons to do this.,True
+I am since two years in this company.,I have been in this company for two years.,I am since two years in this company.,False
+She didn’t told me about it.,She didn’t tell me about it.,She didn’t tell me about it.,True
+The life is hard sometimes.,Life is hard sometimes.,The life is hard sometimes.,False
+I have visited last year Paris.,I visited Paris last year.,I have visited last year Paris.,False
+He is married with a doctor.,He is married to a doctor.,He is married with a doctor.,False
+We discussed about the problem.,We discussed the problem.,We discussed the problem.,True
+I didn’t understood what you said.,I didn’t understand what you said.,I didn’t understand what you said.,True
